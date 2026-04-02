@@ -10,9 +10,9 @@ After plugin installation, config files are created at:
 
 ```
 plugins/Evolution_Mine/
-├── config.yml          (Main settings)
-├── areas.yml           (Mine data)
-└── messages.yml        (Custom messages)
+├── config.yml             (Main settings)
+├── areas.yml              (Mine data)
+└── lang/(languagefiles)   (Custom messages)
 ```
 
 ---
@@ -22,19 +22,30 @@ plugins/Evolution_Mine/
 ### **Main Settings**
 
 ```yaml
-# Main plugin configuration
-plugin-name: "Evolution Mine"
-version: "1.0"
+delay-time-intraction: 5 # Time (in seconds) a player must wait before interacting with an NPC again
+target-block-distance: 100 # Maximum distance (in blocks) at which a target block can be detected
+mine-updater-debug: false # Enable (true) to log mine updater debug information in the console
+update-notify: true # Enable (true) to receive notifications when a new update is available
+language: en # Language file to use (enter filename without .yml)
 
-# Block selection distance (in blocks)
-target-block-distance: 100
+# Available Language Codes:
+#   en      → English 
+#   zh_CN   → Chinese (Simplified) 
+#   es_ES   → Spanish 
+#   fr_FR   → French 
+#   de_DE   → German 
+#   ja_JP   → Japanese 
+#   pt_BR   → Portuguese (Brazil) 
+#   ru_RU   → Russian 
+#   ko_KR   → Korean 
+#   it_IT   → Italian 
+#   pl_PL   → Polish 
+#   tr_TR   → Turkish 
+#   hi       → Hindi 
+#   hi_en   → Hinglish 
 
-# Mine update interval (in ticks)
-# Default: 20 ticks = 1 second
-update-interval: 20
-
-# Enable debug mode
-debug: false
+settings:
+  autoname-item: true # If true, the item will use its default name; if false, a custom message from the language file will be used
 ```
 
 ---
@@ -104,93 +115,33 @@ areas:
 
 ---
 
-## 📋 messages.yml
+## 📋 Messages
 
-Customize all messages sent to players.
-
-### **Available Messages**
-
-```yaml
-messages:
-  # General messages
-  enter-number-number-of-item: "Enter the number of items:"
-  cancel: "Operation cancelled."
-  
-  # Mine creation messages
-  area-created: "Area created successfully!"
-  area-deleted: "Area deleted!"
-  area-not-found: "Area not found!"
-  
-  # Position messages
-  pos-set: "Position set!"
-  no-block-in-sight: "No block in sight!"
-  
-  # Upgrade messages
-  upgrade-successful: "Mine upgraded!"
-  not-enough-items: "Not enough items!"
-  max-level-reached: "Maximum level reached!"
-  
-  # Error messages
-  permission-denied: "You don't have permission!"
-  not-in-game: "This command can only be run in-game!"
-```
+Customize all messages sent to players in lang/(language).yml.
 
 ---
 
-## 🔧 Configuration Best Practices
 
-### **Recommended Settings**
-
-**For Small Servers (10-50 players):**
-```yaml
-target-block-distance: 100
-update-interval: 20
-debug: false
-```
-
-**For Medium Servers (50-200 players):**
-```yaml
-target-block-distance: 150
-update-interval: 30
-debug: false
-```
-
-**For Large Servers (200+ players):**
-```yaml
-target-block-distance: 200
-update-interval: 50
-debug: false
-```
-
----
 
 ## 📝 Editing Configuration Files
 
-### **Step 1: Stop the server**
 
-```bash
-/stop
-```
 
-### **Step 2: Edit the file**
+### **Step 1: Edit the file**
 
 Use any text editor (Notepad++, VS Code, etc.)
 
-### **Step 3: Save the file**
+### **Step 2: Save the file**
 
 Make sure formatting is correct (YAML is whitespace-sensitive!)
 
-### **Step 4: Restart server**
-
-```bash
-/start
-```
-
-### **Step 5: Reload plugin**
+### **Step 3: Reload plugin**
 
 ```bash
 /evo reload
 ```
+
+
 
 ---
 
@@ -270,6 +221,7 @@ LAPIS_ORE
 REDSTONE_ORE
 COPPER_ORE
 AMETHYST_BLOCK
+ETC
 ```
 
 ---
@@ -297,16 +249,7 @@ type:
     layer: 3
 ```
 
----
 
-## 💾 Backup Configuration
-
-Always backup your config files!
-
-```bash
-# Copy backup
-cp plugins/Evolution_Mine/areas.yml plugins/Evolution_Mine/areas.yml.backup
-```
 
 ---
 
