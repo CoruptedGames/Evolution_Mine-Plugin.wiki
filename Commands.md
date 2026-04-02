@@ -1,8 +1,9 @@
-# 📋 Commands Reference
+# Commands 
 
-Complete list of all 21 Evolution Mine commands.
+Complete list of all Evolution Mine commands.
 
 **Permission Required:** `evomine.admin`
+**Note : `/evo yes/no`** No Permission Required
 
 ---
 
@@ -11,7 +12,7 @@ Complete list of all 21 Evolution Mine commands.
 ### **/evo**
 - **Description:** Show basic welcome message
 - **Usage:** `/evo`
-- **Output:** Welcome banner with command tips
+- **Output:** Welcome message with command tips
 
 ### **/evo help**
 - **Description:** Display all commands with hover descriptions
@@ -42,7 +43,7 @@ Complete list of all 21 Evolution Mine commands.
 - **Description:** Set the FIRST corner position
 - **Parameters:** `<areaName>` - Mine name
 - **How to use:** Look at a block, run command
-- **Max Distance:** 100 blocks
+- **Max Distance:** 100 blocks (Note - Change this distance in config.yml)
 - **Example:** `/evo mine setPos1 diamondMine`
 - **Output:** "Position 1 for area diamondMine set at X, Y, Z"
 
@@ -50,7 +51,7 @@ Complete list of all 21 Evolution Mine commands.
 - **Description:** Set the SECOND corner position
 - **Parameters:** `<areaName>` - Mine name
 - **How to use:** Look at opposite corner block, run command
-- **Max Distance:** 100 blocks
+- **Max Distance:** 100 blocks (Note - Change this distance in config.yml)
 - **Example:** `/evo mine setPos2 diamondMine`
 - **Output:** "Position 2 for area diamondMine set at X, Y, Z"
 - **Note:** pos1 and pos2 form a cuboid region
@@ -226,6 +227,8 @@ Output: "Mine Type set to Dynamic and will update upward and will change 5 layer
 | `/evo mine unlinkArea` | Unlink areas | ✅ admin |
 | `/evo mine listArea` | List mines | ✅ admin |
 | `/evo mine removeArea` | Delete mine | ✅ admin |
+| `/evo yes` | To donation | No Permission |
+| `/evo no` | Cancel donation | No Permission |
 
 **Total: 21 Commands**
 
