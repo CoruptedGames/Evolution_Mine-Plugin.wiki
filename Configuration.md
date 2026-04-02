@@ -271,7 +271,7 @@ This updates:
 
 ## 🚀 Next Steps
 
-- [⚡ Setup Guide](Setup-Guide) - Create mines
+- [⚡ Setup Guide](Setup‐Guide) - Create mines
 - [📋 Commands](Commands) - Learn commands
 - [❓ FAQ](FAQ) - Common questions
 
