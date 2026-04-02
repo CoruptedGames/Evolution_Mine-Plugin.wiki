@@ -146,7 +146,7 @@ If you see "This command can only be run by operators", you don't have permissio
 
 ## 🚀 Next Steps
 
-- [⚡ Setup Guide](Setup-Guide) - Start creating mines
+- [⚡ Setup Guide](Setup‐Guide) - Start creating mines
 - [📋 Commands](Commands) - Learn all commands
 - [⚙️ Configuration](Configuration) - Advanced settings
 
