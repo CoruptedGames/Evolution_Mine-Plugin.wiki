@@ -97,7 +97,7 @@ plugins/Evolution_Mine/
 
 ## 🚀 Next Steps
 
-- [⚡ Setup Guide](Setup-Guide) - Learn how to create your first mine
+- [⚡ Setup Guide](Setup‐Guide) - Learn how to create your first mine
 - [📋 Commands](Commands) - See all available commands
 - [⚙️ Configuration](Configuration) - Customize settings
 
