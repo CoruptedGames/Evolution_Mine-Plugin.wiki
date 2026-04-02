@@ -141,7 +141,7 @@ Display mine coordinates:
 
 ## 🚀 Next Steps
 
-- [⚡ Setup Guide](Setup-Guide) - Create mines using these placeholders
+- [⚡ Setup Guide](Setup‐Guide) - Create mines using these placeholders
 - [📋 Commands](Commands) - Learn all commands
 - [⚙️ Configuration](Configuration) - Advanced customization
 
