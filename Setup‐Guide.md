@@ -203,7 +203,7 @@ Choose between static (normal) or dynamic (expanding):
 ```
 /evo mine settype diamondMine dynamic up 3
 ```
-- Expands upward 3 layers each regeneration
+- Expands upward 3 layers each level up
 
 ---
 
