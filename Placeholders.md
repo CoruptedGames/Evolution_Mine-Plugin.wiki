@@ -108,34 +108,6 @@ Display mine coordinates:
 
 ---
 
-## 🔗 Integration Examples
-
-### **With DeluxeChat**
-
-```
-<player>: I am at mine level %evomine_clvl_myMine%
-```
-
----
-
-### **With AdvancedScoreboard**
-
-```yaml
-Lines:
-  - "&6Mine Progress"
-  - "&bLevel: %evomine_clvl_diamondMine%"
-  - "&bNeeded: %evomine_required_diamondMine%"
-```
-
----
-
-### **With EssentialsX**
-
-```
-/setwarp mineinfo Diamond Mine - Level %evomine_clvl_diamondMine%
-```
-
----
 
 ## ✅ Requirements
 
@@ -155,20 +127,6 @@ Lines:
 
 **Issue:** PlaceholderAPI not working  
 **Solution:** Verify PlaceholderAPI is installed: `/papi info`
-
----
-
-## 💻 Code Reference
-
-Your placeholders come from `placeholders.java`:
-
-```java
-public class placeholders extends PlaceholderExpansion {
-    // Identifier: "evomine"
-    // 9 placeholders available
-    // Auto-updates when data changes
-}
-```
 
 ---
 
