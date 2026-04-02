@@ -185,4 +185,4 @@ Level 5: 80% Diamond + 20% Emerald
 
 ---
 
-**All features work with Paper 1.21 and tested on 1.21.1.1!** ✅
+**All features work with Paper 1.21 and tested on 1.21.11!** ✅
