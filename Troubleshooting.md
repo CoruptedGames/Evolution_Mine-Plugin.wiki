@@ -334,7 +334,7 @@ This will show more detailed errors in console!
 
 1. ✅ Check [FAQ](FAQ) page
 2. ✅ Check [Commands](Commands) page
-3. ✅ Read [Setup Guide](Setup-Guide)
+3. ✅ Read [Setup Guide](Setup‐Guide)
 4. ✅ Check [Placeholders](Placeholders) guide
 5. ✅ Report issue on GitHub or Discord
 
