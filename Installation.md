@@ -3,7 +3,7 @@
 ## 🔧 System Requirements
 
 - **Server:** Paper 1.21 or later
-- **Java:** Java 17 or higher
+- **Java:** Java 21 or higher
 - **Plugins:** See dependencies below
 
 ## 📦 Dependencies (REQUIRED)
@@ -43,16 +43,8 @@ plugins/
 └── PlaceholderAPI.jar
 ```
 
-### **Step 2: Restart Server**
 
-```bash
-/restart
-# or
-/stop
-(restart manually)
-```
-
-### **Step 3: Install Evolution Mine**
+### **Step 2: Install Evolution Mine**
 
 1. Download `EvolutionMine.jar`
 2. Place in `/plugins/` folder:
@@ -64,6 +56,15 @@ plugins/
    ```bash
    /restart
    ```
+
+### **Step 3: Restart Server**
+
+```bash
+/restart
+# or
+/stop
+(restart manually)
+```
 
 ### **Step 4: Verify Installation**
 
@@ -87,9 +88,9 @@ After first startup, these files are created:
 
 ```
 plugins/Evolution_Mine/
-├── config.yml          (Main settings)
-├── areas.yml           (Mine data)
-└── messages.yml        (Custom messages)
+├── config.yml                (Main settings)
+├── areas.yml                 (Mine data)
+└── lang/languages.yml        (Custom messages)
 ```
 
 ---
