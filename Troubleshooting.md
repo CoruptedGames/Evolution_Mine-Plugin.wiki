@@ -27,10 +27,6 @@ Common issues and solutions for Evolution Mine.
 
 ### **Issue: Missing dependency error**
 
-**Error Message:**
-```
-[ERROR] Citizens not found! Evolution Mine disabled.
-```
 
 **Solution:** Install missing plugin:
 - [Citizens](https://www.spigotmc.org/resources/citizens.13811/)
@@ -275,10 +271,7 @@ PlaceholderAPI not found
 **Solutions:**
 1. ✅ Restore from backup (if available)
 2. ✅ Delete file and let plugin regenerate:
-   ```bash
-   rm plugins/Evolution_Mine/config.yml
-   /reload
-   ```
+   
 3. ✅ Check for YAML syntax errors online
 
 ---
@@ -292,10 +285,6 @@ PlaceholderAPI not found
 2. ✅ Restore from backup
 3. ✅ Make sure plugin saved changes: `/evo reload`
 
-**Prevention:**
-- Regular backups: `cp plugins/Evolution_Mine/ backup/`
-- Use version control (Git)
-- Monitor console for errors
 
 ---
 
@@ -347,7 +336,7 @@ This will show more detailed errors in console!
 2. ✅ Check [Commands](Commands) page
 3. ✅ Read [Setup Guide](Setup-Guide)
 4. ✅ Check [Placeholders](Placeholders) guide
-5. ✅ Report issue on GitHub
+5. ✅ Report issue on GitHub or Discord
 
 ---
 
