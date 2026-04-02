@@ -86,7 +86,7 @@ admin:
 Edit `server.properties`:
 
 ```properties
-ops=Amit4411,Player2,Player3
+ops=Player1,Player2,Player3
 ```
 
 All OPs automatically get `evomine.admin`
