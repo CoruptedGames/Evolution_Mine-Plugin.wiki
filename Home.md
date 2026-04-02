@@ -1,4 +1,4 @@
-# Evolution Mine Plugin
+# 🪓 Evolution Mine Plugin
 
 Welcome to the official wiki for the **Evolution Mine** Minecraft plugin!
 
@@ -42,7 +42,7 @@ Players can mine, upgrade, and unlock better blocks as they progress, making it 
 ---
 
 ## 🔗 Useful Links
-
+- [Discord](https://discord.com/invite/9xEH6abZ8k)
 - [Get Support](https://github.com/CoruptedGames/Evolution_Mine-Plugin/issues)
 
 ---
