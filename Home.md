@@ -1,8 +1,8 @@
-# 🪓 Evolution Mine Plugin
+# Evolution Mine Plugin
 
 Welcome to the official wiki for the **Evolution Mine** Minecraft plugin!
 
-> **Built for Paper 1.21, tested on Paper 1.21.1.1**
+> **Built for Paper 1.21, tested on Paper 1.21.11**
 
 ## 📋 What is Evolution Mine?
 
@@ -30,35 +30,20 @@ Players can mine, upgrade, and unlock better blocks as they progress, making it 
 
 - ✅ Multi-level mines with customizable ore/block distribution
 - ✅ Auto-regenerating mines on timer
-- ✅ Upgrade mines using special items or currency
-- ✅ NPC integration for upgrades (requires Citizens)
+- ✅ Upgrade mines using special items  
+- ✅ **NPC integration for upgrades** (requires Citizens)
 - ✅ Dynamic/static mines & area hierarchy
 - ✅ Anti-suffocation safety system
-- ✅ **Built-in PlaceholderAPI support** (9 placeholders)
+- ✅ **Built-in PlaceholderAPI support** (requires PlaceholderAPI)
 - ✅ Full WorldEdit, WorldGuard integration
 - ✅ Complete customization via YAML config
-- ✅ 21 admin commands for full control
+- ✅ Commands for full control
 
 ---
 
 ## 🔗 Useful Links
 
-- [Plugin Repository](https://github.com/Amit4411/evolution-mine)
-- [Get Support](https://github.com/Amit4411/evolution-mine/issues)
-- [Wiki Repository](https://github.com/Amit4411/evowiki)
-
----
-
-## 🎮 Perfect For
-
-| Server Type | Compatibility |
-|---|---|
-| Prison Servers | ⭐⭐⭐⭐⭐ PERFECT |
-| Economy Servers | ⭐⭐⭐⭐⭐ PERFECT |
-| Skyblock Servers | ⭐⭐⭐⭐ EXCELLENT |
-| RPG Servers | ⭐⭐⭐⭐ EXCELLENT |
-| Survival Servers | ⭐⭐⭐ GOOD |
-| Adventure Servers | ⭐⭐⭐ GOOD |
+- [Get Support](https://github.com/CoruptedGames/Evolution_Mine-Plugin/issues)
 
 ---
 
@@ -66,4 +51,4 @@ Players can mine, upgrade, and unlock better blocks as they progress, making it 
 
 ---
 
-**Version:** Latest | **Paper:** 1.21 | **Tested:** 1.21.1.1
+**Version:** 3.0.0 | **Paper:** 1.21 | **Tested:** 1.21.11
