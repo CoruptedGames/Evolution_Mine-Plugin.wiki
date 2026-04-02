@@ -179,7 +179,7 @@ Level 5: 80% Diamond + 20% Emerald
 
 ## 🚀 Next Steps
 
-- [⚡ Setup Guide](Setup-Guide) - Create your first mine
+- [⚡ Setup Guide](Setup‐Guide) - Create your first mine
 - [📋 Commands](Commands) - Learn all commands
 - [🧩 Placeholders](Placeholders) - Use placeholders in your server
 
