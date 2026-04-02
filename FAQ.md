@@ -510,7 +510,7 @@ A: Check GitHub repository for sponsorship options.
 
 ## 🎯 Need More Help?
 
-1. ✅ Read [Setup Guide](Setup-Guide)
+1. ✅ Read [Setup Guide](Setup‐Guide)
 2. ✅ Check [Troubleshooting](Troubleshooting)
 3. ✅ Review [Commands](Commands)
 4. ✅ Check [Configuration](Configuration)
