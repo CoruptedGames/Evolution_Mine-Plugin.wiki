@@ -17,7 +17,7 @@ Players can mine, upgrade, and unlock better blocks as they progress, making it 
 - [📥 Installation](Installation)
 - [✨ Features](Features)
 - [📋 Commands List](Commands)
-- [⚡ Setup Guide](Setup-Guide)
+- [⚡ Setup Guide](Setup‐Guide)
 - [🧩 Placeholders](Placeholders)
 - [🔑 Permissions](Permissions)
 - [⚙️ Configuration](Configuration)
