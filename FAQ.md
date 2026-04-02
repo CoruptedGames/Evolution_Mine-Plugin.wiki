@@ -12,17 +12,7 @@ A: Evolution Mine is a Minecraft plugin that lets server admins create customiza
 
 ---
 
-### **Q: What servers can use this plugin?**
 
-A: Perfect for:
-- Prison servers ⭐⭐⭐⭐⭐
-- Economy servers ⭐⭐⭐⭐⭐
-- Skyblock servers ⭐⭐⭐⭐
-- RPG servers ⭐⭐⭐⭐
-- Survival servers ⭐⭐⭐
-- Any custom gamemode
-
----
 
 ### **Q: Do I need dependencies?**
 
@@ -49,7 +39,7 @@ A: Yes! Create as many mines as you want:
 
 ### **Q: Is the plugin updated for latest Minecraft?**
 
-A: Yes! Built for **Paper 1.21** and tested on **Paper 1.21.1.1**
+A: Yes! Built for **Paper 1.21** and tested on **Paper 1.21.11**
 
 ---
 
@@ -60,7 +50,7 @@ A: Yes! Built for **Paper 1.21** and tested on **Paper 1.21.1.1**
 A: 
 1. Player mines ore and collects items
 2. Player gathers required number of items
-3. Player uses NPC or command to upgrade
+3. Player uses NPC
 4. Mine level increases
 5. Better ore spawns on next regeneration
 
@@ -205,7 +195,7 @@ A: Yes! Any Minecraft item works as upgrade currency:
 
 A: Not built-in to Evolution Mine, but you can:
 - Use CommandLink plugin to run commands
-- Create custom plugin integration
+- Or use Citizens Command to add command
 - Use economy plugins like Vault
 
 ---
@@ -221,7 +211,7 @@ A: Not directly, but works great with:
 **Recommended setup:**
 ```
 Mining ore → ShopGUI+ sells it → Player gets money
-Player gets enough money → Upgrades mine
+Player gets enough money → Buy required item→ Upgrades mine
 ```
 
 ---
@@ -441,11 +431,7 @@ A: Yes! It integrates with:
 
 ---
 
-### **Q: Is there an API for developers?**
 
-A: Check the plugin repository on GitHub for developer documentation.
-
----
 
 ## 🚀 Performance Questions
 
@@ -480,7 +466,7 @@ A: Unlimited! But consider:
 ### **Q: Where do I report bugs?**
 
 A: Report on GitHub:
-[GitHub Issues](https://github.com/Amit4411/evolution-mine/issues)
+[GitHub Issues](https://github.com/CoruptedGames/Evolution_Mine-Plugin/issues)
 
 ---
 
@@ -495,7 +481,7 @@ A: Create GitHub issue with:
 
 ### **Q: Is there a Discord for support?**
 
-A: Check GitHub repository for community links.
+A: Yes There is  [Discord](https://discord.com/invite/9xEH6abZ8k)
 
 ---
 
@@ -528,7 +514,7 @@ A: Check GitHub repository for sponsorship options.
 2. ✅ Check [Troubleshooting](Troubleshooting)
 3. ✅ Review [Commands](Commands)
 4. ✅ Check [Configuration](Configuration)
-5. ✅ Report issue on GitHub
+5. ✅ Report issue on GitHub or Discord
 
 ---
 
